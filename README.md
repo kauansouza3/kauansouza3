@@ -1,5 +1,4 @@
-
-
+![banner](banner.jpeg)
 <div align="center">
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&color=39FF14&center=true&vCenter=true&width=600&lines=inicializando+kauan_souza...;NOC+%7C+Redes+e+Telecom;aprendendo+SOC+e+OSINT)
