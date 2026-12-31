@@ -1,4 +1,7 @@
+
+
 ![banner](banner.jpeg)
+
 <div align="center">
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&color=39FF14&center=true&vCenter=true&width=600&lines=inicializando+kauan_souza...;NOC+%7C+Redes+e+Telecom;aprendendo+SOC+e+OSINT)
@@ -12,22 +15,22 @@
 
 </div>
 
+```diff
++ user: kauan
++ status: conectado e aprendendo
+- OS: Kali Linux + Windows 11
++ > [carregando perfil...]
 ```
-user: kauan
-status: conectado e aprendendo
-OS: Kali Linux + Windows 11
-> [carregando perfil...]
-```
 
-**→ quem sou:** Operador de Redes 1 (NOC) em Bragança Paulista. Monitoro a rede, configuro equipamentos e apoio as equipes de campo. Ainda aprendendo, um dia de cada vez.
+**→ <font color="#39FF14">quem sou:</font>** Operador de Redes 1 (NOC) em Bragança Paulista. Monitoro a rede, configuro equipamentos e apoio as equipes de campo. Ainda aprendendo, um dia de cada vez.
 
-**→ sei mexer com:** Huawei, Datacom, Cisco, FiberHome, rádios, Zabbix, SecureCRT, MikroTik, FTTH, OLT, PON.
+**→ <font color="#FF3131">sei mexer com:</font>** Huawei, Datacom, Cisco, FiberHome, rádios, Zabbix, SecureCRT, MikroTik, FTTH, OLT, PON.
 
-**→ tô aprendendo:** Defesa Cibernética SOC na IBSEC, OSINT na IDCiber, Redes de Computadores na UNIASSELVI, Kali Linux e Wireshark na prática.
+**→ <font color="#39FF14">tô aprendendo:</font>** Defesa Cibernética SOC na IBSEC, OSINT na IDCiber, Redes de Computadores na UNIASSELVI, Kali Linux e Wireshark na prática.
 
-**→ laboratórios que fiz:** brute force SSH em lab isolado, ARP/NDP spoofing na minha rede, comandos Linux que uso.
+**→ <font color="#FF3131">laboratórios que fiz:</font>** brute force SSH em lab isolado, ARP/NDP spoofing na minha rede, comandos Linux que uso.
 
-**→ pergunta pra mim:** redes, fibra, rádios, ou como é sair do NOC pro SOC. Aceito dicas.
+**→ <font color="#39FF14">pergunta pra mim:</font>** redes, fibra, rádios, ou como é sair do NOC pro SOC. Aceito dicas.
 
 <div align="center">
 
