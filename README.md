@@ -1,31 +1,40 @@
 <div align="center">
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&color=39FF14&center=true&vCenter=true&width=600&lines=inicializando+kauan_souza...;NOC+%7C+Redes+e+Telecom;estudando+SOC+e+OSINT)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&color=39FF14&center=true&vCenter=true&width=600&lines=inicializando+kauan_souza...;NOC+%7C+Redes+e+Telecom;aprendendo+SOC+e+OSINT)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kauansouzas3/)
 
+<img src="https://github-readme-stats.vercel.app/api?username=kauansouza3&show_icons=true&theme=tokyonight&hide_border=true" height="150" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=kauansouza3&theme=tokyonight&hide_border=true" height="150" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=kauansouza3&theme=tokyo-night&hide_border=true" width="100%" />
+
 </div>
 
+```
+user: kauan
+status: conectado e aprendendo
+OS: Kali Linux + Windows 11
+> [carregando perfil...]
+```
 
-| **sys.config / sobre mim** | **monitor de rede** |
-| --- | --- |
-| ```\nundefined user: kauan status: conectado OS: Kali Linux + Windows 11 > [carregando perfil...]\n``` | ```\nundefined > sh noc_health_check.sh [ALIVE] Node: kauan_souza [OK] Monitoramento de rede ativo [OK] Huawei / Datacom / Cisco / FiberHome [OK] Radios configurados ----------------------------------------- System Status: APRENDENDO TODO DIA\n``` |
+**→ quem sou:** Operador de Redes 1 (NOC) em Bragança Paulista. Monitoro a rede, configuro equipamentos e apoio as equipes de campo. Ainda aprendendo, um dia de cada vez.
 
-**→ realidade atual:** Operador de Redes 1 (NOC) em Bragança Paulista, monitorando a rede, configurando equipamentos e apoiando as equipes de campo.
+**→ sei mexer com:** Huawei, Datacom, Cisco, FiberHome, rádios, Zabbix, SecureCRT, MikroTik, FTTH, OLT, PON.
 
-**→ aprendendo:** Defesa Cibernética SOC na IBSEC, OSINT na IDCiber, Redes de Computadores na UNIASSELVI.
+**→ tô aprendendo:** Defesa Cibernética SOC na IBSEC, OSINT na IDCiber, Redes de Computadores na UNIASSELVI, Kali Linux e Wireshark na prática.
 
-**→ laboratórios:** brute force SSH em lab isolado, ARP/NDP spoofing na minha rede, comandos Linux que uso.
+**→ laboratórios que fiz:** brute force SSH em lab isolado, ARP/NDP spoofing na minha rede, comandos Linux que uso.
 
-**→ pergunta pra mim:** redes, fibra, radios, ou como é sair do NOC pro SOC.
+**→ pergunta pra mim:** redes, fibra, rádios, ou como é sair do NOC pro SOC. Aceito dicas.
 
 <div align="center">
 
 ![Redes](https://img.shields.io/badge/Redes-NOC-2ea44f)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-estudando-557C94)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-aprendendo-557C94)
 ![Wireshark](https://img.shields.io/badge/Wireshark-pratica-1679A7)
 ![SOC](https://img.shields.io/badge/SOC-aprendendo-orange)
 
-Aprendendo todo dia um pouco mais.
+![Snake](https://raw.githubusercontent.com/kauansouza3/kauansouza3/output/github-contribution-grid-snake-dark.svg)
 
 </div>
